@@ -1,1 +1,1 @@
-# France-Country-Website
+# France-Country-Website<!DOCTYPE html>
