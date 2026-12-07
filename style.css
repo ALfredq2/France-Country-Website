@@ -8,3 +8,12 @@ nav a{
   width:18.5%;
   text-align:center;
 }
+.body{
+  font-family:Arial;
+}
+a{
+  text-decoration:none;
+}
+nav:hover{
+  border:2px solid black;
+}
