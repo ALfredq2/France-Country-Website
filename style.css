@@ -5,7 +5,7 @@ nav a{
   color:black;
   margin:0 10px 0 10px;
   display:inline-block;
-  width:18.5%;
+  width:17%;
   text-align:center;
 }
 .body{
@@ -13,7 +13,31 @@ nav a{
 }
 a{
   text-decoration:none;
+  color:white;
+  font-weight:bold;
+}
+.container{
+  display:flex;
+}
+.column{
+  flex-direction:column;
+}
+.center{
+  align-items:center;
+  justify-content:center;
+}
+nav a{
+  text-align:center;
+  padding:10px;
+  transition:0.5;
+  flex:1;
 }
 nav:hover{
-  border:2px solid black;
+  border:5px solid black;
+}
+#banner{
+    background-color:white;
+}
+#footer{
+  background-color:red;
 }
