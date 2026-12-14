@@ -67,14 +67,12 @@ nav:hover{
 }
 #footer:hover{
   border:16px solid rgb(125,0,255);
-
 }
 #footer1:hover{
   border:16px solid white;
 }
 #footer2:hover{
   border:16px solid blue;
-
 }
 #footer3:hover{
   border:16px solid orangered;
@@ -86,6 +84,15 @@ nav:hover{
 .logo{
   background-color:white;
   color:rgb(125,0,255);
+}
+#left:hover{
+  border:5px solid blue;
+}
+#center.logo:hover{
+  border:5px solid rgb(125,0,255);
+}
+#right:hover{
+  border:5px solid red;
 }
 hr{
   height:20px;
