@@ -33,7 +33,7 @@ nav a{
   flex:1;
 }
 p{
-  padding:40px;
+  padding:25px;
 }
 nav:hover{
   border:5px solid black;
@@ -64,6 +64,28 @@ nav:hover{
   color:white;
   padding:20px;
   flex:1;
+}
+#footer:hover{
+  border:16px solid rgb(125,0,255);
+
+}
+#footer1:hover{
+  border:16px solid white;
+}
+#footer2:hover{
+  border:16px solid blue;
+
+}
+#footer3:hover{
+  border:16px solid orangered;
+}
+#logo{
+  background-color:white;
+  color:blue;
+}
+.logo{
+  background-color:white;
+  color:rgb(125,0,255);
 }
 hr{
   height:20px;
