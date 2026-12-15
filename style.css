@@ -1,13 +1,13 @@
 nav{
-  padding:5px
+  padding:20px;
 }
 nav a{
-  border:10px solid white;
-  background-color:rgb(125,0,255);
-  color:white;
+  border:10px solid rgb(255,0,125);
+  background-color:white;
+  color:rgb(255,0,125);
   margin:0 10px 0 10px;
   display:inline-block;
-  width:17%;
+  width:16%;
   text-align:center;
 }
 .body{
@@ -17,6 +17,12 @@ a{
   text-decoration:none;
   color:white;
   font-weight:bold;
+}
+a:hover{
+  border:10px solid white;
+  background-color:rgb(255,0,125);
+  text-decoration:underline;
+  color:white;
 }
 .container{
   display:flex;
@@ -38,11 +44,28 @@ p{
   padding:25px;
 }
 nav:hover{
-  border:10px solid rgb(125,0,255);
-  background-color:white;
+  border:10px solid white;
+  background-color:rgb(125,0,255);
 }
 #banner{
-    background-color:white;
+  border:10px solid rgb(125,0,255);
+  background-color:blue;
+}
+#banner:hover{
+  border:10px solid blue;
+  background-color:rgb(125,0,255);
+}
+#heading{
+  font-size:64px;
+  background-color:#6945d5;
+  color:white;
+}
+#heading:hover{
+  background-color:white;
+  color:#6945d5;
+}
+h1{
+  padding:20px;
 }
 #footer{
   border:10px solid white;
@@ -93,8 +116,14 @@ nav:hover{
   color:red;
 }
 #logo{
+  border:10px solid blue;
   background-color:white;
   color:blue;
+}
+#logo:hover{
+  border:10px solid white;
+  background-color:blue;
+  color:white;
 }
 #left{
   border:10px solid red;
