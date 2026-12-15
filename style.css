@@ -2,7 +2,9 @@ nav{
   padding:5px
 }
 nav a{
-  color:black;
+  border:10px solid white;
+  background-color:rgb(125,0,255);
+  color:white;
   margin:0 10px 0 10px;
   display:inline-block;
   width:17%;
@@ -36,63 +38,105 @@ p{
   padding:25px;
 }
 nav:hover{
-  border:5px solid black;
+  border:10px solid rgb(125,0,255);
+  background-color:white;
 }
 #banner{
     background-color:white;
 }
 #footer{
-  background-color:red;
+  border:10px solid white;
+  background-color:rgb(125,0,255);
   color:white;
   padding:20px;
   flex:1;
 }
 #footer1{
-  background-color:red;
+  border:10px solid white;
+  background-color:rgb(255,0,125);
   color:white;
   padding:20px;
   flex:1;
 }
 #footer2{
-  background-color:red;
+  border:10px solid white;
+  background-color:blue;
   color:white;
   padding:20px;
   flex:1;
 }
 #footer3{
+  border:10px solid white;
   background-color:red;
   color:white;
   padding:20px;
   flex:1;
 }
 #footer:hover{
-  border:16px solid rgb(125,0,255);
+  border:10px solid rgb(125,0,255);
+  background-color:white;
+  color:rgb(125,0,255);
 }
 #footer1:hover{
-  border:16px solid white;
+  border:10px solid rgb(255,0,125);
+  background-color:white;
+  color:rgb(255,0,125);
 }
 #footer2:hover{
-  border:16px solid blue;
+  border:10px solid blue;
+  background-color:white;
+  color:blue;
 }
 #footer3:hover{
-  border:16px solid orangered;
+  border:10px solid red;
+  background-color:white;
+  color:red;
 }
 #logo{
   background-color:white;
   color:blue;
 }
-.logo{
+#left{
+  border:10px solid red;
+}
+#center.div{
+  border:10px solid blue;
+  background-color:white;
+  color:blue;
+}
+#center.center{
+  border:10px solid rgb(125,0,255);
   background-color:white;
   color:rgb(125,0,255);
 }
+#center.logo{
+  border:10px solid rgb(255,0,125);
+  background-color:white;
+  color:rgb(255,0,125);
+}
+#right{
+  border:10px solid rgba(0,0,255,0.5);
+}
 #left:hover{
-  border:5px solid blue;
+  border:10px solid rgba(0,0,255,0.5);
+}
+#center.div:hover{
+  border:10px solid white;
+  background-color:blue;
+  color:white;
+}
+#center.center:hover{
+  border:10px solid white;
+  background-color:rgb(125,0,255);
+  color:white;
 }
 #center.logo:hover{
-  border:5px solid rgb(125,0,255);
+  border:10px solid white;
+  background-color:rgb(255,0,125);
+  color:white;
 }
 #right:hover{
-  border:5px solid red;
+  border:10px solid red;
 }
 hr{
   height:20px;
