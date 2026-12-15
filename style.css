@@ -57,10 +57,12 @@ nav:hover{
 }
 #heading{
   font-size:64px;
+  border:rgb(125,0,255);
   background-color:#6945d5;
   color:white;
 }
 #heading:hover{
+  border:10px solid rgb(125,0,255);
   background-color:white;
   color:#6945d5;
 }
