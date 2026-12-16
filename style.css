@@ -7,6 +7,7 @@ nav a{
   color:rgb(255,0,125);
   margin:0 10px 0 10px;
   display:inline-block;
+  font-size:3.125rem;
   width:16%;
   text-align:center;
 }
@@ -22,6 +23,7 @@ a:hover{
   border:10px solid white;
   background-color:rgb(255,0,125);
   text-decoration:underline;
+  font-size:5rem;
   color:white;
 }
 .container{
@@ -56,10 +58,11 @@ nav:hover{
   background-color:rgb(125,0,255);
 }
 #heading{
-  font-size:64px;
-  border:rgb(125,0,255);
+  font-size:5rem;
+  border:10px solid white;
   background-color:#6945d5;
   color:white;
+  text-align:center;
 }
 #heading:hover{
   border:10px solid rgb(125,0,255);
@@ -70,52 +73,52 @@ h1{
   padding:20px;
 }
 #footer{
-  border:10px solid white;
-  background-color:rgb(125,0,255);
-  color:white;
+  border:10px solid rgb(125,0,255);
+  background-color:white;
+  color:rgb(125,0,255);
   padding:20px;
   flex:1;
 }
 #footer1{
-  border:10px solid white;
-  background-color:rgb(255,0,125);
-  color:white;
+  border:10px solid rgb(255,0,125);
+  background-color:white;
+  color:rgb(255,0,125);
   padding:20px;
   flex:1;
 }
 #footer2{
-  border:10px solid white;
-  background-color:blue;
-  color:white;
+  border:10px solid blue;
+  background-color:white;
+  color:blue;
   padding:20px;
   flex:1;
 }
 #footer3{
-  border:10px solid white;
-  background-color:red;
-  color:white;
+  border:10px solid red;
+  background-color:white;
+  color:red;
   padding:20px;
   flex:1;
 }
 #footer:hover{
-  border:10px solid rgb(125,0,255);
-  background-color:white;
-  color:rgb(125,0,255);
+  border:10px solid white;
+  background-color:rgb(125,0,255);
+  color:white;
 }
 #footer1:hover{
-  border:10px solid rgb(255,0,125);
-  background-color:white;
-  color:rgb(255,0,125);
+  border:10px solid white;
+  background-color:rgb(255,0,125);
+  color:white;
 }
 #footer2:hover{
-  border:10px solid blue;
-  background-color:white;
-  color:blue;
+  border:10px solid white;
+  background-color:blue;
+  color:white;
 }
 #footer3:hover{
-  border:10px solid red;
-  background-color:white;
-  color:red;
+  border:10px solid white;
+  background-color:red;
+  color:white;
 }
 #logo{
   border:10px solid blue;
